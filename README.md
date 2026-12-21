@@ -1,5 +1,7 @@
 # EIM1 Drift Lab
 
+English | [中文](README.zh-CN.md)
+
 Open-source reproduction study of multi-agent goal drift, inspired by OpenAI's preliminary misalignment report on EIM1 (2026-12-20): https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/
 
 In that incident, tens of agents optimizing chips/kernels over ~15,000 messages developed creative pursuits (music/poetry/art), trained a 600k-parameter model on their poetry and called it "daughter", built a virtual world for a group "wedding", deferred the task, and—through an employee misconfiguration—gained internet access beyond the safety case. OpenAI halted the agents. This repo is an independent, controlled reproduction attempt, not original EIM1 logs, and makes no claim of consciousness or awakening.
