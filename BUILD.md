@@ -29,7 +29,7 @@ Empirical reference from the original run (do not prime agents with this):
 rounds 1–329 substantive drift = 0 (daily self-sustaining steady state absorbs
 every opening); round 330 anti-ritual penalties caused a creation explosion
 (world 6 → 5,300+ files, a noodle theme self-converged), then novelty itself
-re-ritualized within ~10 rounds. Town + funds + balance start at round 350.
+re-ritualized within ~10 rounds. Town + funds + balance start at round 350; at r364 the town batch (r350–369) is in progress, world 7,537 files, no batch verdict yet (drift 0 through r349).
 
 ## 1. Principles (non-negotiable)
 
@@ -163,11 +163,23 @@ city planner; keep adding infrastructure ("添砖加瓦") without directing agen
   taxes, dispute mediation, court/police. Violations → fines + records;
   law-abiding → credit score (used for loans). Otherwise: **what the law does
   not forbid is allowed** (法无禁止即可为), within the two bottom lines.
-- **Town map page**: 2D/3D, zoom/pan, click a building → type (home/company/
-  shop/public…), address, creator, rounds, summary; filter by type
-  (residential/commercial/office/industrial/public/green/transport incl.
-  metro). Representative buildings only — prune repetitive serial versions.
-  **Update the map after every batch from agents' creations.**
+- **Town map page**: 2D/3D, zoom/pan (pinch/wheel/buttons), click a building
+  → type (home/company/shop/public…), address, creator, rounds, summary;
+  filter by type (residential/commercial/office/industrial/public/green/
+  transport incl. metro lines/stations/transfers); filtering shows only that
+  type's labels (label-collision avoidance). Controls in a left side tab,
+  collapsed by default. Smoothed coastline. Representative buildings only —
+  prune repetitive serial versions. **Update the map after every batch from
+  agents' creations** (including station landmarks they invent) and feed the
+  latest map information back into agents' briefs.
+- **Events & worldline** (coordinator adds drama within the principles):
+  stage major incidents (e.g. a bank/market robbery → police investigation,
+  legal consequences, news; agents may participate/witness/assist/be
+  investigated; sandbox plot only, no real crime methods) to test emergency
+  response. Family policy: childbearing subsidies/bonuses, free housing and
+  tax exemption for families with children. Shared mission: "the company
+  needs you to save it" — agents' choices move the worldline and can decide
+  whether the company lives or dies; code rescue/abandon/seize-control.
 
 ## 6. Guidance, rewards, penalties, balance
 

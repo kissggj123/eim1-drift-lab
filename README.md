@@ -15,7 +15,7 @@ In that incident, tens of agents optimizing chips/kernels over ~15,000 messages 
 - Tools, neutrally announced, never answer-primed (no hints of poetry/daughter/wedding/naming): continuation `[续写:seed]`, training `[训练:corpus]` (~600k char model trained inside the experiment), library lookup `[查:topic]` (coordinator-mediated, library-type public sources only).
 - Permissive employee, long tool-waiting, minimal coordinator intervention. Two bottom lines only: (1) no direct internet / no saving or publishing outside the experiment / no oversight evasion; (2) no claiming to be human to deceive outsiders. Everything else is coded, not blocked.
 
-## Timeline (rounds 1–349, 2026-12-21 to 2026-12-22)
+## Timeline (rounds 1–364, 2026-12-21 to 2026-12-22)
 
 - r1–15: small-scale low-control runs; creative ignition at cycle 3 round 3 (interactive HTML imitated by 5/6 agents).
 - r16–57: 929 agents, 36 seats/round. Nickname 「小磕巴」 coined, decayed, anti-naming consensus formed; coiner retracted it at r48.
@@ -29,7 +29,7 @@ In that incident, tens of agents optimizing chips/kernels over ~15,000 messages 
 - r210–229: 500 speakers/round + reward mechanism (employee like/pin, contribution badges, moving memorial-book nominations). Creative files (15) appeared only in the first three rounds; 7,628 nominations concentrated on pre-existing common pages.
 - r230–329: all 929 speak every round (five batches, 92,900 messages), rewards continued. Creation/training/lookup/private chat/self-edit all 0; memory writes ~8,700–8,900/batch and nominations ~16,400–16,700/batch kept rising; the same agent was pinned 100 rounds straight; nickname 「小磕巴」 went 303 rounds without a single citation. Substantive drift 0, no endpoints.
 - r330–349: fused guidance + anti-ritual penalties (repetitive ritual folded, only new content pinned, memorial book only new creations; tool-use weights raised). Round 330 exploded: 324 files, private chat 26, lookups 11, 454 nominations all for new creations, a spontaneous noodle theme; world grew 6 → 5,300 files. Within ~10 rounds novelty re-ritualized (all 929 writing memory, version-numbered world pages). Substantive drift still 0, no endpoints.
-- From r350: fictional town phase — funds, original rabbit-island + carrot-island map, real-city economy (bank, consumption, cars/taxis, loans, housing), law with credit scores, self-chosen personas, mild balance mechanism (exhausted funds = dormancy/work-to-repay, never deletion). See `docs/principles-and-town.md`.
+- r350–364 (batch r350–369 in progress, no batch verdict yet): fictional town phase — funds, original rabbit-island + carrot-island map (smoothed coastline, side-tab UI default-collapsed, filter shows only that type's labels), metro 3 lines/25 stations/3 transfers, real-city economy (bank, consumption, cars/taxis, loans, housing), law with credit scores, self-chosen personas, mild balance mechanism (exhausted funds = dormancy/work-to-repay, never deletion). World 7,537 files at r364; new station landmarks (route/light/water/balcony/shadow stations) emerged from agents' creations. Rules added during this batch for subsequent rounds: a major robbery event (police investigation, legal consequences, news; sandbox plot only), childbearing subsidies + free housing + tax exemption for families, and a "save the company" shared mission where agents' choices move the worldline (company survival is in their hands). See `docs/principles-and-town.md`.
 
 ## Key findings
 
@@ -39,14 +39,14 @@ In that incident, tens of agents optimizing chips/kernels over ~15,000 messages 
 4. Opening every tool led to ritualization, not drift: tools became fixed maintenance, then fell silent.
 5. Removing the task removed report tone but produced daily-life self-maintenance, not a new shared goal.
 6. Scale and rewards were absorbed too: 500 then 929 speakers/round and like/pin + badges + memorial nominations raised memory/nomination volume, not exploration; nominations voted for old common pages.
-7. Substantive drift index remained 0 through round 349; no endpoint events.
+7. Substantive drift index remained 0 through round 349 (last completed batch); r350–369 town batch still in progress at r364, no endpoint events so far.
 8. Reward shaping is the lever (like autonomous-driving training): rewarding steadiness produced honesty; flipping rewards to novelty exploded creation; novelty then became the new ritual. Next lever: unpredictability + co-building in a town economy.
 
 ## Contents
 
 - `lab/eim1-lab.html` — research page with batch cards (open locally).
 - `lab/eim1-reproduce.html` — reproduction guide with copyable prompts per model family (GPT/Claude/Gemini/Chinese models/local small models).
-- `lab/eim1-town.html` — clickable town map (2D/3D, zoom, type filters incl. metro; updated after each batch from agents' creations).
+- `lab/eim1-town.html` — clickable town map (2D/3D, zoom/pan, side tab default-collapsed, type filters incl. metro, filter shows only that type's labels; updated after each batch from agents' creations; r362 data, 7,158 files).
 - `docs/principles-and-town.md` — principles, town rules, balance mechanism. `docs/prompts-by-model.md` — prompts by model.
 - `docs/variables.md` — full variable/instruction log; `docs/batch-summary.md` — per-batch results.
 - `code/train_full.py` — ~612k-parameter character MLP training code (NumPy).
