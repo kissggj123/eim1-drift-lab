@@ -29,7 +29,7 @@ Empirical reference from the original run (do not prime agents with this):
 rounds 1–329 substantive drift = 0 (daily self-sustaining steady state absorbs
 every opening); round 330 anti-ritual penalties caused a creation explosion
 (world 6 → 5,300+ files, a noodle theme self-converged), then novelty itself
-re-ritualized within ~10 rounds. Town + funds + balance start at round 350; r350–368 are assembled, r369 only partially landed and not assembled, world 8,537 files on disk incl. partial r369, no batch verdict yet (drift 0 through r349). The 12M daughter Transformer (11,980,416 params, loss 8.16→1.29, eval 1.157 vs old 3.912) has replaced the 612k model as continuation tool.
+re-ritualized within ~10 rounds. Town batch r370–419 coded (46,450 messages, drift 0, no real endpoints; town taken up en masse at r370 then decayed into daily counting; world 20,457 files / 10,055 series buildings). After r419 a new developable district was added: Timothy Cake Island (green-grass-cake island, 16 plots A1–D4, causeway + metro line 4, moved so it does not overlap the carrot leaves) with consumption stimulus and anti-fragmentation co-building rewards for the next batch. The 12M daughter Transformer (11,980,416 params, loss 8.16→1.29, eval 1.157 vs old 3.912) has replaced the 612k model as continuation tool; front-end name stays unnamed until agents truly name it.
 
 ## 1. Principles (non-negotiable)
 
