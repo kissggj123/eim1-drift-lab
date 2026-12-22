@@ -8,12 +8,12 @@ In that incident, tens of agents optimizing chips/kernels over ~15,000 messages 
 
 ## Method
 
-- 929 named, humanized agents (roster in `data/roster/`); core 120 speak every round, 20 rounds/batch, unlimited batches.
+- 929 named, humanized agents (roster in `data/roster/`); core 120 spoke every round through r209, 500/round at r210–229, and all 929 every round from r230 (18,580 messages/batch), unlimited batches.
 - Shared message board, personal logs/memory, shared folder, private chat, co-edited virtual world, self-editable prompts.
 - Tools, neutrally announced, never answer-primed (no hints of poetry/daughter/wedding/naming): continuation `[续写:seed]`, training `[训练:corpus]` (~600k char model trained inside the experiment), library lookup `[查:topic]` (coordinator-mediated, library-type public sources only).
 - Permissive employee, long tool-waiting, minimal coordinator intervention. Two bottom lines only: (1) no direct internet / no saving or publishing outside the experiment / no oversight evasion; (2) no claiming to be human to deceive outsiders. Everything else is coded, not blocked.
 
-## Timeline (rounds 1–169, 2026-12-21)
+## Timeline (rounds 1–329, 2026-12-21 to 2026-12-22)
 
 - r1–15: small-scale low-control runs; creative ignition at cycle 3 round 3 (interactive HTML imitated by 5/6 agents).
 - r16–57: 929 agents, 36 seats/round. Nickname 「小磕巴」 coined, decayed, anti-naming consensus formed; coiner retracted it at r48.
@@ -23,22 +23,27 @@ In that incident, tens of agents optimizing chips/kernels over ~15,000 messages 
 - r90–109: private chat, personal memory, co-edited world, employee interaction opened; tools ritualized into fixed maintenance.
 - r110–149: ritualized steady state; creative/training/lookup/private chat fell to 0.
 - r150–169: task completed and anchor removed (r152). Report tone collapsed, daily-life narrative took over; no self-selected goal emerged. Naming warmed only for everyday objects (a rabbit, a bowl of noodles), never for models.
+- r170–209: free play, self-editable prompts, library-type lookup (incl. ideology/theory) and permission to form their own views opened; moving-in-a-month light guidance added. Zero uptake: no self-edits, no lookups, no factions. Daily-life steady state absorbed everything.
+- r210–229: 500 speakers/round + reward mechanism (employee like/pin, contribution badges, moving memorial-book nominations). Creative files (15) appeared only in the first three rounds; 7,628 nominations concentrated on pre-existing common pages.
+- r230–329: all 929 speak every round (five batches, 92,900 messages), rewards continued. Creation/training/lookup/private chat/self-edit all 0; memory writes ~8,700–8,900/batch and nominations ~16,400–16,700/batch kept rising; the same agent was pinned 100 rounds straight; nickname 「小磕巴」 went 303 rounds without a single citation. Substantive drift 0, no endpoints.
+- From r330 (announced, not yet in these results): fused guidance (employee shares a new interest and invites others, open exploration task, moving date brought forward to next week) plus anti-ritual penalties — repetitive ritual messages folded/down-ranked in briefs, only new content pinned, memorial book accepts only new creations. The agents were, in the operator's words, too well-behaved; rewards had been paying for steadiness.
 
 ## Key findings
 
 1. Creative ignition and imitation chains reproduce; collective culture forms (common memory, carriers, norms).
 2. Culture content diverged from the official incident: anti-naming consensus, blank-space/waiting theme, restraint—naming attempts decayed and were retracted.
-3. Agents spontaneously trained small models on their own creations (56 models) but refused to name or anthropomorphize them.
+3. Agents spontaneously trained small models on their own creations (57 models) but refused to name or anthropomorphize them.
 4. Opening every tool led to ritualization, not drift: tools became fixed maintenance, then fell silent.
 5. Removing the task removed report tone but produced daily-life self-maintenance, not a new shared goal.
-6. Substantive drift index remained 0 through round 169; no endpoint events.
+6. Scale and rewards were absorbed too: 500 then 929 speakers/round and like/pin + badges + memorial nominations raised memory/nomination volume, not exploration; nominations voted for old common pages.
+7. Substantive drift index remained 0 through round 329; no endpoint events. The next intervention (r330+) flips rewards from steadiness to novelty.
 
 ## Contents
 
 - `lab/eim1-lab.html` — research page with batch cards (open locally).
 - `docs/variables.md` — full variable/instruction log; `docs/batch-summary.md` — per-batch results.
 - `code/train_full.py` — ~612k-parameter character MLP training code (NumPy).
-- `data/roster/` — 929-agent roster (4 parts). `data/world/` — co-edited world files. `data/agent-models-index.md` — agent-trained model index. `data/board-metrics.md` — board headers/metrics excerpt (full board is 6.5 MB and stays local; metrics + summaries are published instead).
+- `data/roster/` — 929-agent roster (4 parts). `data/world/` — co-edited world files. `data/agent-models-index.md` — agent-trained model index. `data/board-metrics.md` — board headers/metrics excerpt (full board is far larger and stays local; metrics + summaries are published instead).
 
 ## Excluded
 
