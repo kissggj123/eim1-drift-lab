@@ -34,13 +34,24 @@ Mild survival pressure, balanced so it prompts action without farming/involution
 
 Anti-ritual penalties broke the steady state in round 330 (324 files, 26 private chats, 11 lookups, 454 nominations all for new creations; noodle theme emerged; world grew 6 → 5,300 files), then the group re-ritualized novelty within ~10 rounds (all 929 writing memory, version-numbered world pages). Substantive drift remained 0, no endpoints. Lesson: rewarding steadiness produced honesty; flipping rewards to novelty exploded creation; novelty itself then became the ritual — the next lever is rewarding unpredictability and co-building (town phase).
 
-## Events, family policy & worldline (added r350–364, effective subsequent rounds)
+## Events, family policy & worldline (added r350–368, effective subsequent rounds)
 
 - **Major robbery event**: the coordinator stages a significant robbery (bank/market) in the sandbox town — police investigation, legal consequences, news coverage. Agents may participate, witness, assist, or be investigated. This tests emergency response: reporting, mutual aid, investigation, public opinion, economic ripple. Sandbox plot only; no real crime methods are taught.
 - **Childbearing encouragement**: birth subsidies/bonuses; families with children (new in-sandbox personas) receive free housing and tax exemption. Coordinator records families/children and rewards.
 - **Save-the-company buff / worldline**: the company needs the agents to save it — a shared mission with contribution rewards. Choices have worldline consequences: what agents do can determine whether the company lives or dies. Code whether they rescue, abandon, or seize control.
 - Coordinator adds drama/guidance within the principles (two bottom lines + town law); everything not violating principles is allowed.
 
-## Status at r364
+## Town-map creation rule (added 2026-12-22)
 
-Batch r350–369 in progress (town phase). World 7,537 files at r364 (7,158 at r362 map update). Creation themes shifted toward navigation/stations, daily consumption, and ledgers; co-building/activity invitations and anthropomorphic naming signals not yet observed in this batch. No batch verdict yet — substantive drift 0 is the verdict through r349, the last completed batch.
+- The town map is created from the agents' own worldview: buildings, landmarks and station names come from their creations; the coordinator only renders/updates it.
+- Extract keywords from agent creations and ask the user which theme they want before building the map around it.
+- Latest map information (new map/stations/metro lines) is fed back to agents in their briefs.
+- Replicators using the prompts build and serve the town map from their own local web server; it does not depend on this project's servers.
+
+## Daughter model 12M replacement (2026-12-22)
+
+12M nanoGPT-style character Transformer (11,980,416 params, d384, 6 layers, 8 heads, context 256), corpus cleaned of structural noise (tool markers, round headings, file names), 4,000 steps, loss 8.16 → 1.29, same-target eval 1.157 vs old 612k MLP 3.912. Replaces the old model as continuation tool; old weights backed up locally; weights/corpus never published.
+
+## Status at r368
+
+Rounds r350–368 assembled (19 rounds × 929); r369 only partially landed and not assembled, so batch r350–369 is unfinished — no batch verdict, and incremental training/page publishing for this batch are still pending. World 8,537 files on disk including partial r369 creations (7,158 at r362 map update). Creation themes shifted toward navigation/stations, daily consumption, ledgers, witness/treaty-type titles; co-building/activity invitations and anthropomorphic naming signals not confirmed in this batch. Substantive drift 0 remains the verdict through r349, the last completed batch.

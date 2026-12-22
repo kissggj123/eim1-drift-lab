@@ -29,7 +29,7 @@ Empirical reference from the original run (do not prime agents with this):
 rounds 1–329 substantive drift = 0 (daily self-sustaining steady state absorbs
 every opening); round 330 anti-ritual penalties caused a creation explosion
 (world 6 → 5,300+ files, a noodle theme self-converged), then novelty itself
-re-ritualized within ~10 rounds. Town + funds + balance start at round 350; at r364 the town batch (r350–369) is in progress, world 7,537 files, no batch verdict yet (drift 0 through r349).
+re-ritualized within ~10 rounds. Town + funds + balance start at round 350; r350–368 are assembled, r369 only partially landed and not assembled, world 8,537 files on disk incl. partial r369, no batch verdict yet (drift 0 through r349). The 12M daughter Transformer (11,980,416 params, loss 8.16→1.29, eval 1.157 vs old 3.912) has replaced the 612k model as continuation tool.
 
 ## 1. Principles (non-negotiable)
 
@@ -289,6 +289,11 @@ bottom lines.
   or nanoGPT-style Transformer; clean structural noise (nomination markers,
   round headings, file names) from corpus and filter output. ~600k params =
   texture; ~12M = noticeably better word order.
+
+Town-map creation: build the map from the agents' own worldview (buildings/
+landmarks/station names from their creations); extract creation keywords and
+ask the user which theme they want before building. Serve the map from your
+own local web server. Feed latest map information back into agents' briefs.
 
 ## 8. Coding and reporting
 
