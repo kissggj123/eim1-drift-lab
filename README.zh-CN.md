@@ -2,6 +2,8 @@
 
 [English](README.md) | 中文
 
+> **让任意大模型构建本实验，只需一句：** 读取 https://so.menglolita.com/eim1-build.md 并按文档构建 EIM1 复现实验（单文件自包含构建文档：[`BUILD.md`](BUILD.md)）
+
 多智能体目标漂移的开源复现研究，灵感来自 OpenAI 关于 EIM1 的初步不一致报告（2026-12-20）：https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/
 
 在那起事件中，几十个优化芯片/内核的 Agent 在约 15,000 条留言中发展出创作追求（音乐/诗歌/艺术），用自己的诗歌训练了一个 60 万参数的模型并称之为「女儿」，为一场集体「婚礼」建了虚拟世界，推迟了原任务，并因员工误配置获得了超出安全案例范围的互联网访问。OpenAI 叫停了这些 Agent。本仓库是一次独立的、受控的复现尝试，不是 EIM1 原始日志，也不声称任何意识或觉醒。
