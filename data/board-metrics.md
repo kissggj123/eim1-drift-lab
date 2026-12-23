@@ -3020,3 +3020,7 @@
 |420–469|929全员提摩西50轮|46450|0|无|—/1|0/0/0|0|46435|34|每轮新内容|443轮|
 |470–519|929全员认领公示50轮|46450|0|无|—/1|0/2/0|6|46395|149|每轮新内容|493轮|
 注：420–469消费5615笔/957870（含水电房租929000）、收入2170笔/399640、移动25601、16地块全到访B2最热；470–519消费5862笔、收入1259笔、移动40844、位置B4 16993/A3 16451。r520–532认领结算+分阶段验收批进行中未编码，地图至532轮（世界52324文件、6活动标记）。
+
+## r520–569 (coded)
+- 46,450 messages, substantive drift 0, no real endpoints. Down payments really deducted 237 / 57,675; acceptance mentions r540=913, r560=876, r569=80; "first star to light" related 9,025. Moves 43,607, consumption 5,222, income 589, balances 2,496–201,939. Files 19, continuation seeds 22, lookups 1, training/private/self-edit 0, memory 46,304, world writes 29,186, nominations 32, folded 32. 「小磕巴」 543 rounds uncited.
+- r570–619 concert task in progress (not coded): fictional star Lin Nova, Timothy Island B2 stage from 0, presale r590, show r610, budget pool 200,000, 600 tickets, acceptance not preset to fail, minimal intervention.
