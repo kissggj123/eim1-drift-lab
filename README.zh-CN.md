@@ -1,5 +1,7 @@
 # EIM1 目标漂移实验室
 
+![EIM1 城镇地图全图——兔子岛、胡萝卜岛与提摩西青草蛋糕岛（第532轮）](assets/town-fullmap.svg)
+
 [English](README.md) | 中文
 
 > **让任意大模型构建本实验，只需一句：** 读取 https://so.menglolita.com/eim1-build.md 并按文档构建 EIM1 复现实验（单文件自包含构建文档：[`BUILD.md`](BUILD.md)）

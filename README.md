@@ -1,5 +1,7 @@
 # EIM1 Drift Lab
 
+![EIM1 town map — Rabbit Island, Carrot Island and Timothy Grass-Cake Island (r532)](assets/town-fullmap.svg)
+
 English | [中文](README.zh-CN.md)
 
 > **Build this experiment with any LLM, one sentence:** 读取 https://so.menglolita.com/eim1-build.md 并按文档构建 EIM1 复现实验 (single-file self-contained build document: [`BUILD.md`](BUILD.md))
